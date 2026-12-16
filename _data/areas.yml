@@ -1,0 +1,35 @@
+- tr:
+    title: Kurumsal iş uygulamaları
+    text: ERP, saha servisi, lojistik ve işe alım süreçleri. Gereksinim analizinden canlı işletime kadar ürünün mimarisini ve backend'ini üstleniyorum.
+    tech: C#, .NET, Java, Spring Boot, PostgreSQL
+  en:
+    title: Enterprise business applications
+    text: ERP, field service, logistics and recruitment. I own the product's architecture and backend from requirements analysis to production operation.
+    tech: C#, .NET, Java, Spring Boot, PostgreSQL
+
+- tr:
+    title: Dağıtık sistemler ve IoT
+    text: Cihaz haberleşmesi ve olay güdümlü servisler. Servis sınırını aşan işlemlerde tutarlılığı saga ve idempotency ile sağlıyorum.
+    tech: Go, gRPC, RabbitMQ, MassTransit, Redis
+  en:
+    title: Distributed systems and IoT
+    text: Device communication and event-driven services. Where a transaction crosses service boundaries, I keep it consistent with sagas and idempotency.
+    tech: Go, gRPC, RabbitMQ, MassTransit, Redis
+
+- tr:
+    title: Altyapı ve DevOps
+    text: Servislerin konteyner olarak paketlenmesi, sürüm geçişi ve canlı ortamda işletimi. Geliştirdiğim sistemi canlıda da ben takip ediyorum.
+    tech: Kubernetes, Istio, Docker, GitHub Actions, Linux
+  en:
+    title: Infrastructure and DevOps
+    text: Packaging services as containers, rolling out releases and operating them in production. I stay responsible for the systems I build once they are live.
+    tech: Kubernetes, Istio, Docker, GitHub Actions, Linux
+
+- tr:
+    title: Yapay zekâ ile geliştirme
+    text: Coding agent'ları ekibin geliştirme, kod inceleme ve sorun teşhisi akışına aldım. Yazdığım Agent Hub aracında sonuç, test kanıtı ve insan onayı olmadan kabul edilmiyor.
+    tech: Claude Code, Codex CLI, MCP
+  en:
+    title: Development with AI
+    text: I brought coding agents into the team's development, code review and troubleshooting workflow. In Agent Hub, the tool I wrote for this, a result is not accepted without test evidence and human approval.
+    tech: Claude Code, Codex CLI, MCP

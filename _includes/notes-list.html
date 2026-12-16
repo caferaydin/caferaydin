@@ -1,0 +1,22 @@
+{%- assign L = page.lang | default: site.lang -%}
+{%- assign t = site.data.ui[L] -%}
+{%- if L == 'en' -%}{%- assign notes = site.notes_en | sort: "date" | reverse -%}{%- else -%}{%- assign notes = site.notes | sort: "date" | reverse -%}{%- endif -%}
+<header class="page-head">
+  <div class="shell">
+    <h1>{{ t.notes_page_title }}</h1>
+    <p class="lead">{{ t.notes_page_lead }}</p>
+  </div>
+</header>
+<section class="section shell">
+  <ul class="note-list">
+    {%- for n in notes %}
+    <li>
+      <time datetime="{{ n.date | date_to_xmlschema }}">{{ n.date | date: "%d.%m.%Y" }}</time>
+      <div>
+        <h2><a href="{{ n.url | relative_url }}">{{ n.title }}</a></h2>
+        <p>{{ n.excerpt | strip_html }}</p>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

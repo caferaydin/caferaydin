@@ -1,0 +1,88 @@
+{%- assign L = page.lang | default: site.lang -%}
+{%- assign t = site.data.ui[L] -%}
+{%- assign profile = site.data.profile -%}
+{%- if L == 'en' -%}{%- assign notes = site.notes_en | sort: "date" | reverse -%}{%- assign base = '/en' -%}{%- else -%}{%- assign notes = site.notes | sort: "date" | reverse -%}{%- assign base = '' -%}{%- endif -%}
+<section class="hero">
+  <div class="shell hero-grid">
+    <div class="hero-copy">
+      <h1>{{ t.hero_title }}</h1>
+      <p class="lead">{{ t.hero_lead }}</p>
+      <div class="actions">
+        <a class="button button-light" href="mailto:{{ profile.email }}">{{ t.email_cta }}</a>
+        <a class="button button-outline" href="{{ profile.linkedin }}">{{ t.linkedin_cta }}</a>
+      </div>
+    </div>
+    <div class="showcase" data-showcase>
+      <div class="showcase-tabs" role="tablist" aria-label="{{ t.products_label }}">
+        {%- for p in site.data.products %}
+        <button type="button" role="tab" id="tab-{{ p.id }}" aria-controls="panel-{{ p.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"{% unless forloop.first %} tabindex="-1"{% endunless %}>{{ p.name | remove: "COREX " }}</button>
+        {%- endfor %}
+      </div>
+      {%- for p in site.data.products %}
+      {%- assign c = p[L] %}
+      <div class="showcase-panel" role="tabpanel" id="panel-{{ p.id }}" aria-labelledby="tab-{{ p.id }}"{% unless forloop.first %} hidden{% endunless %}>
+        <img src="{{ p.image | relative_url }}" alt="{{ c.alt }}" width="1440" height="900"{% unless forloop.first %} loading="lazy"{% endunless %}>
+        <div class="showcase-text">
+          <h2>{{ p.name }}</h2>
+          <p>{{ c.summary }}</p>
+          <a href="{{ p.url }}">{{ p.domain }}</a>
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section shell">
+  <h2>{{ t.areas_title }}</h2>
+  <dl class="rows">
+    {%- for a in site.data.areas %}
+    <div class="row">
+      <dt>{{ a[L].title }}</dt>
+      <dd>{{ a[L].text }}<span class="tech">{{ a[L].tech }}</span></dd>
+    </div>
+    {%- endfor %}
+  </dl>
+</section>
+
+<section class="band" id="fintech">
+  <div class="shell split">
+    <div class="split-intro">
+      <h2>{{ t.fintech_title }}</h2>
+      <p>{{ t.fintech_text }}</p>
+    </div>
+    <ul class="entries">
+      {%- for f in site.data.fintech %}
+      <li>
+        <h3>{{ f[L].title }}</h3>
+        <p>{{ f[L].text }}</p>
+        <span class="tech">{{ f[L].tech }}</span>
+        {%- if f.link %}
+        <a href="{{ f.link }}">{{ f[L].link_label }}</a>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section shell two-col">
+  <div>
+    <h2>{{ t.xp_title }}</h2>
+    <ul class="plain-list">
+      {%- for job in site.data.experience limit: 3 %}
+      <li><strong>{{ job[L].role }}, {{ job.company }}</strong><span>{{ job[L].period }}</span></li>
+      {%- endfor %}
+    </ul>
+    <a class="more" href="{{ base | append: '/cv/' | relative_url }}">{{ t.xp_more }}</a>
+  </div>
+  <div>
+    <h2>{{ t.notes_title }}</h2>
+    <ul class="plain-list">
+      {%- for n in notes limit: 3 %}
+      <li><a href="{{ n.url | relative_url }}">{{ n.title }}</a><span>{{ n.date | date: "%d.%m.%Y" }}</span></li>
+      {%- endfor %}
+    </ul>
+    <a class="more" href="{{ base | append: '/notes/' | relative_url }}">{{ t.notes_more }}</a>
+  </div>
+</section>

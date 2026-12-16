@@ -1,0 +1,48 @@
+# Yalnızca kodda karşılığı olan işler yazılır; müşteri ve kurum adı verilmez.
+- tr:
+    title: Çoklu sağlayıcı ödeme API'si
+    text: iyzico, PayTR ve Akbank adaptörlerini tek sözleşme arkasında toplayan servis. Uygulama, sağlayıcıyı bilmeden ödeme alır; her işlem kalıcı olarak kaydedilir.
+    tech: .NET, PostgreSQL
+  en:
+    title: Multi-provider payment API
+    text: A service that puts iyzico, PayTR and Akbank adapters behind a single contract. The application takes payments without knowing the provider, and every transaction is recorded.
+    tech: .NET, PostgreSQL
+
+- tr:
+    title: Sanal POS ve cüzdan entegrasyonu
+    text: 3D Secure ödeme, iptal, iade, ödeme linki ve işlem sorgulama. Cüzdan tarafında bakiye ve para çekme akışları.
+    tech: .NET
+  en:
+    title: Virtual POS and wallet integration
+    text: 3D Secure payment, cancellation, refund, payment links and transaction queries. Balance and withdrawal flows on the wallet side.
+    tech: .NET
+
+- tr:
+    title: Sadakat ve işlem servisleri
+    text: Cüzdan bakiyesi ve hareket geçmişi sunan servis ile işlem mesajlarını mükerrer kayda izin vermeden işleyen kuyruk tüketicisi.
+    tech: Go, RabbitMQ, PostgreSQL
+  en:
+    title: Loyalty and transaction services
+    text: A service for wallet balances and history, and a queue consumer that processes transaction messages without creating duplicates.
+    tech: Go, RabbitMQ, PostgreSQL
+
+- tr:
+    title: Muhasebe ve e-belge
+    text: QuickBooks entegrasyonu, Logo ERP verisi üzerinde raporlama ve UBL tabanlı e‑fatura ile e‑irsaliye.
+    tech: .NET, T-SQL, UBL
+  en:
+    title: Accounting and e-documents
+    text: QuickBooks integration, reporting on Logo ERP data, and UBL-based e‑invoices and e‑despatch notes.
+    tech: .NET, T-SQL, UBL
+
+- link: https://github.com/caferaydin/NationalityVerification
+  tr:
+    title: Kimlik doğrulama servisi
+    text: QR ile başlayan kimlik kartı ve fotoğraf yükleme akışı için kavram kanıtı. Kimlik numarası loglara açık hâlde yazılmaz.
+    tech: Java, Spring Boot
+    link_label: Kaynak kodu GitHub'da
+  en:
+    title: Identity verification service
+    text: A proof of concept for an ID card and photo upload flow that starts with a QR code. The national ID number is never logged in plain form.
+    tech: Java, Spring Boot
+    link_label: Source code on GitHub

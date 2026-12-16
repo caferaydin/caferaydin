@@ -1,0 +1,92 @@
+# Core X Logic ürünleri. Sıra, ana sayfadaki vitrinin ve Ürünler sayfasının sırasıdır.
+- id: teknik-servis
+  name: COREX Teknik Servis
+  url: https://teknikservis.corexlogic.com
+  domain: teknikservis.corexlogic.com
+  image: /assets/images/products/teknik-servis.jpg
+  tech: [.NET, PostgreSQL, Flutter]
+  tr:
+    kind: Saha servis yönetimi
+    summary: İş emri, atama ve stok ofiste; internet olmasa da çalışan teknisyen uygulaması sahada.
+    alt: COREX Teknik Servis personel atama panosu ve teknisyen mobil uygulaması
+    points:
+      - Talepten kapanışa kadar tek iş emri kaydı
+      - Çevrimdışı çalışan mobil teknisyen uygulaması
+      - Periyodik bakım, stok ve alt servis hakedişi
+  en:
+    kind: Field service management
+    summary: Work orders, dispatch and stock in the office; a technician app that keeps working offline in the field.
+    alt: COREX Teknik Servis dispatch board and technician mobile app
+    points:
+      - One work order record from request to closure
+      - A mobile technician app that works offline
+      - Periodic maintenance, stock and subcontractor settlement
+
+- id: nakliye360
+  name: Nakliye360
+  url: https://nakliye360.com
+  domain: nakliye360.com
+  image: /assets/images/products/nakliye360.jpg
+  tech: [.NET, PostgreSQL, React, Flutter]
+  tr:
+    kind: Lojistik pazaryeri
+    summary: Yük sahibi ile nakliyeciyi buluşturan platform. İlan açılır, doğrulanmış nakliyeciler teklif verir, yük canlı konumla izlenir.
+    alt: Nakliye360 ana sayfası ve yük ilanı formu
+    points:
+      - Web panelleri, iOS ve Android uygulaması
+      - Taşıyıcı doğrulama, teklif ve puanlama süreçleri
+      - SMS, WhatsApp ve harita entegrasyonları
+  en:
+    kind: Logistics marketplace
+    summary: A platform that brings shippers and carriers together. A load is posted, verified carriers bid, and the shipment is tracked by live location.
+    alt: Nakliye360 home page and load posting form
+    points:
+      - Web portals, iOS and Android apps
+      - Carrier verification, bidding and rating
+      - SMS, WhatsApp and maps integrations
+
+- id: corex-erp
+  name: COREX ERP
+  url: https://erp.corexlogic.com
+  domain: erp.corexlogic.com
+  image: /assets/images/products/corex-erp.jpg
+  tech: [.NET, PostgreSQL, TypeScript]
+  tr:
+    kind: Kurumsal kaynak planlama
+    summary: Üretim ve dağıtım firmaları için satış, satın alma, stok, lojistik, üretim ve finansı tek sistemde yürüten ERP.
+    alt: COREX ERP satış siparişi ekranı
+    points:
+      - Tekliften faturaya birbirine bağlı belgeler
+      - Entegratörden bağımsız e-belge katmanı
+      - Üretim, stok ve muhasebe tek veritabanında
+  en:
+    kind: Enterprise resource planning
+    summary: An ERP for manufacturing and distribution companies that runs sales, purchasing, inventory, logistics, production and finance in one system.
+    alt: COREX ERP sales order screen
+    points:
+      - Linked documents from quotation to invoice
+      - A provider-independent e-document layer
+      - Production, stock and accounting in one database
+
+- id: kariora
+  name: Kariora
+  url: https://kariora.com
+  domain: kariora.com
+  image: /assets/images/products/kariora.jpg
+  tech: [Java, Next.js, LLM]
+  tr:
+    kind: Yapay zekâ destekli işe alım
+    summary: Her başvuruyu ilanın kriterlerine göre değerlendiren ve uyum skorunu yazılı gerekçesiyle gösteren aday takip sistemi.
+    alt: Kariora ana sayfası ve aday uyum skoru ekranı
+    points:
+      - Alt skorları ve gerekçesi görünen değerlendirme
+      - Son kararın her zaman insanda kaldığı akış
+      - Çok kiracılı, API öncelikli mimari
+  en:
+    kind: AI-assisted recruitment
+    summary: An applicant tracking system that evaluates every application against the posting's criteria and shows the fit score with its written rationale.
+    alt: Kariora home page and candidate fit score screen
+    points:
+      - Evaluation with visible sub-scores and rationale
+      - A flow where the final decision stays with a person
+      - Multi-tenant, API-first architecture

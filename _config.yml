@@ -1,19 +1,28 @@
 title: Cafer Aydın
 email: zng.caferaydin@gmail.com
 description: >-
-  Cafer Aydın — Senior Software Developer. Java & .NET backend,
-  distributed systems, microservice architectures and ERP/CRM integrations.
+  Cafer Aydın, Kronos Energy'de yazılım müdürü ve Core X Logic kurucu ortağı.
+  Kurumsal iş uygulamaları, ödeme altyapısı, dağıtık sistemler ve Kubernetes.
 url: "https://caferaydin.github.io"
-baseurl: ""
+# Site, caferaydin/caferaydin deposundan yayınlanır; tüm yollar bu önekin altındadır.
+baseurl: "/caferaydin"
 lang: tr
+locale: tr_TR
 timezone: Europe/Istanbul
 markdown: kramdown
+author:
+  name: Cafer Aydın
+  url: https://github.com/caferaydin
+social:
+  name: Cafer Aydın
+  links:
+    - https://www.linkedin.com/in/caferaydin/
+    - https://github.com/caferaydin
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
 exclude:
-  - Cafer_Aydin.pdf
   - README.md
   - Gemfile
   - Gemfile.lock
@@ -31,16 +40,20 @@ defaults:
       path: ""
     values:
       layout: default
-      image: /assets/images/og-default.jpg
+      image: /assets/images/og.png
   - scope:
       path: ""
       type: notes
     values:
       layout: note
       lang: tr
+      en_url: /en/notes/
+      alternate: false
   - scope:
       path: ""
       type: notes_en
     values:
       layout: note
       lang: en
+      tr_url: /notes/
+      alternate: false

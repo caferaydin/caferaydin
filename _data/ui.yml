@@ -1,0 +1,70 @@
+tr:
+  skip: İçeriğe geç
+  menu: Menü
+  home: /
+  hero_title: Kurumsal yazılım kurar, canlıda işletirim.
+  hero_lead: Ben Cafer Aydın. Kronos Energy'de yazılım müdürü, Core X Logic'te kurucu ortağım. Teknik servisten lojistiğe, ERP'den ödeme altyapısına, işletmelerin operasyonunu yürüten sistemleri tasarlıyor ve geliştiriyorum.
+  email_cta: E-posta gönder
+  linkedin_cta: LinkedIn profili
+  products_label: Core X Logic ürünleri
+  visit: Ürün sitesine git
+  areas_title: Çalıştığım alanlar
+  fintech_title: Ödeme altyapısı ve entegrasyonlar
+  fintech_text: Para hareketi olan sistemlerde iki şeyi baştan kurarım. Sağlayıcı değişse de iş kodu değişmez, aynı istek iki kez gelse de işlem bir kez yazılır.
+  xp_title: Deneyim
+  xp_more: Deneyimin tamamı
+  notes_title: Son notlar
+  notes_more: Tüm notlar
+  products_title: Core X Logic'te geliştirdiğimiz ürünler
+  products_lead: Dört ürün de canlıda. Mimarileri, backend'leri ve altyapıları benim sorumluluğumda.
+  tech_label: Teknoloji
+  opensource_title: Açık kaynak
+  education_title: Eğitim
+  languages_title: Diller
+  languages_text: Türkçe ana dil. İngilizce teknik dokümantasyon ve geliştirmede aktif.
+  xp_page_title: Yazılım ekibi yönetiyor, ürün geliştiriyorum
+  xp_page_lead: 2021'den beri kurumsal yazılım geliştiriyorum. Bugün Kronos Energy'nin yazılım ekibini yönetiyor, Core X Logic'te dört ürünün mimarisini yürütüyorum.
+  notes_page_title: Teknik notlar
+  notes_page_lead: Yapay zekâ ve agent tabanlı geliştirmede karşılaştığım kavramların kısa açıklamaları.
+  contact_title: Projenizi konuşalım
+  contact_text: Kapsamı, hedefi ve zaman planını birkaç cümleyle yazmanız yeterli.
+  email: E-posta
+  back_notes: Tüm notlar
+  reading: okuma
+  lang_label: Dil seçimi
+  other_lang: English
+en:
+  skip: Skip to content
+  menu: Menu
+  home: /en/
+  hero_title: I build enterprise software and run it in production.
+  hero_lead: I'm Cafer Aydın, software manager at Kronos Energy and co-founder of Core X Logic. I design and develop the systems that run business operations, from field service and logistics to ERP and payments.
+  email_cta: Send an email
+  linkedin_cta: LinkedIn profile
+  products_label: Core X Logic products
+  visit: Visit the product site
+  areas_title: What I work on
+  fintech_title: Payment infrastructure and integrations
+  fintech_text: In systems that move money, I settle two things first. Business code stays the same when the provider changes, and a request that arrives twice is recorded once.
+  xp_title: Experience
+  xp_more: Full experience
+  notes_title: Recent notes
+  notes_more: All notes
+  products_title: The products we build at Core X Logic
+  products_lead: All four are in production. I am responsible for their architecture, backend and infrastructure.
+  tech_label: Technology
+  opensource_title: Open source
+  education_title: Education
+  languages_title: Languages
+  languages_text: Native Turkish. English in active use for technical documentation and development.
+  xp_page_title: I lead a software team and build products
+  xp_page_lead: I have been developing enterprise software since 2021. Today I manage the software team at Kronos Energy and own the architecture of four products at Core X Logic.
+  notes_page_title: Technical notes
+  notes_page_lead: Short explanations of concepts I come across in AI and agent-based development.
+  contact_title: Let's talk about your project
+  contact_text: A few sentences on scope, goal and timeline are enough to start.
+  email: Email
+  back_notes: All notes
+  reading: read
+  lang_label: Language
+  other_lang: Türkçe
