@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://caferaydin.github.io/sitemap.xml
+Sitemap: https://caferaydin.github.io/caferaydin/sitemap.xml

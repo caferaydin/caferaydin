@@ -7,7 +7,7 @@ tags: [hafıza, pattern, wiki, skill]
 reading_time: "5 dk"
 ---
 
-Bir önceki notta [LLM hafızası için beş yaklaşımı](/notes/llm-kalici-hafiza/) sıralamıştık. **Knowledge Pipeline**, bunların içinde "memory files" ile "knowledge graph"ın kesişiminde duran, açıkça tanımlanmış bir **LLM-Wiki pattern**'ı. Temel fikir: modele her soruda ham kaynaktan yeniden cevap ürettirmek yerine, ham kaynakla senin aranda **kalıcı bir wiki'nin** büyütülmesini sağlamak.
+Bir önceki notta [LLM hafızası için beş yaklaşımı]({{ '/notes/llm-kalici-hafiza/' | relative_url }}) sıralamıştık. **Knowledge Pipeline**, bunların içinde "memory files" ile "knowledge graph"ın kesişiminde duran, açıkça tanımlanmış bir **LLM-Wiki pattern**'ı. Temel fikir: modele her soruda ham kaynaktan yeniden cevap ürettirmek yerine, ham kaynakla senin aranda **kalıcı bir wiki'nin** büyütülmesini sağlamak.
 
 Pattern'in kaynağı: [github.com/selmakcby/knowledge-pipeline](https://github.com/selmakcby/knowledge-pipeline) · Selma Akçabay (MIT).
 

@@ -1,14 +1,14 @@
+{%- assign L = page.lang | default: site.lang -%}
+{%- assign t = site.data.ui[L] -%}
 <!doctype html>
-<html lang="{{ page.lang | default: site.lang }}">
+<html lang="{{ L }}">
   <head>
     {% include head.html %}
-    <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
   </head>
   <body>
-    <div class="background-layer" aria-hidden="true"></div>
-    <a class="skip-link" href="#content" style="position:absolute;left:-9999px;top:0;">Skip to content</a>
+    <a class="skip-link" href="#content">{{ t.skip }}</a>
     {% include header.html %}
-    <main id="content" class="shell page-shell">
+    <main id="content">
       {{ content }}
     </main>
     {% include footer.html %}

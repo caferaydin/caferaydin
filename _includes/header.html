@@ -1,37 +1,13 @@
-{% assign nav_items = site.data.navigation.tr %}
-{% assign home_url = '/' %}
-{% if page.lang == 'en' %}
-  {% assign nav_items = site.data.navigation.en %}
-  {% assign home_url = '/en/' %}
-{% endif %}
+{%- if L == 'en' -%}{%- assign other = page.tr_url | default: '/' -%}{%- assign other_code = 'tr' -%}{%- else -%}{%- assign other = page.en_url | default: '/en/' -%}{%- assign other_code = 'en' -%}{%- endif -%}
 <header class="site-header">
   <div class="shell header-inner">
-    <a class="brand" href="{{ home_url | relative_url }}" aria-label="Cafer Aydın — Home">
-      <span class="brand-mark" aria-hidden="true">CA</span>
-      <span class="brand-text">Cafer Aydın</span>
-      <span class="brand-status" aria-label="Available for new work">
-        <span class="dot" aria-hidden="true"></span>
-        {% if page.lang == 'en' %}available{% else %}uygun{% endif %}
-      </span>
-    </a>
-    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-nav" aria-expanded="false">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-    </button>
-    <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
-      {% for item in nav_items %}
-        <a href="{{ item.url | relative_url }}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.title }}</a>
-      {% endfor %}
+    <a class="brand" href="{{ t.home | relative_url }}"{% if page.url == t.home %} aria-current="page"{% endif %}>Cafer Aydın</a>
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">{{ t.menu }}</button>
+    <nav id="site-nav" class="site-nav" aria-label="{{ t.menu }}">
+      {%- for item in site.data.navigation[L] %}
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {%- endfor %}
+      <a class="lang-link" href="{{ other | relative_url }}" lang="{{ other_code }}" hreflang="{{ other_code }}">{{ t.other_lang }}</a>
     </nav>
-    <div class="lang-switch" aria-label="Language switcher">
-      {% if page.lang == 'en' %}
-        <a href="{{ page.tr_url | relative_url }}" aria-label="Türkçe">TR</a>
-        <span aria-hidden="true">/</span>
-        <strong>EN</strong>
-      {% else %}
-        <strong>TR</strong>
-        <span aria-hidden="true">/</span>
-        <a href="{{ page.en_url | relative_url }}" aria-label="English">EN</a>
-      {% endif %}
-    </div>
   </div>
 </header>

@@ -1,0 +1,38 @@
+{%- assign L = page.lang | default: site.lang -%}
+{%- assign t = site.data.ui[L] -%}
+<header class="page-head">
+  <div class="shell">
+    <h1>{{ t.products_title }}</h1>
+    <p class="lead">{{ t.products_lead }}</p>
+  </div>
+</header>
+<div class="shell products">
+  {%- for p in site.data.products %}
+  {%- assign c = p[L] %}
+  <article class="product" id="{{ p.id }}">
+    <a class="product-shot" href="{{ p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ p.image | relative_url }}" alt="" width="1440" height="900"{% unless forloop.first %} loading="lazy"{% endunless %}></a>
+    <div class="product-text">
+      <h2>{{ p.name }}</h2>
+      <p class="product-kind">{{ c.kind }}</p>
+      <p>{{ c.summary }}</p>
+      <ul>
+        {%- for pt in c.points %}
+        <li>{{ pt }}</li>
+        {%- endfor %}
+      </ul>
+      <p class="tech">{{ t.tech_label }}: {{ p.tech | join: ", " }}</p>
+      <a class="button button-dark" href="{{ p.url }}">{{ t.visit }}</a>
+    </div>
+  </article>
+  {%- endfor %}
+</div>
+<section class="band">
+  <div class="shell split">
+    <div class="split-intro"><h2>{{ t.opensource_title }}</h2></div>
+    <ul class="entries">
+      {%- for o in site.data.opensource %}
+      <li><h3><a href="{{ o.url }}">{{ o.name }}</a></h3><p>{{ o[L] }}</p></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

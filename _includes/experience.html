@@ -1,0 +1,45 @@
+{%- assign L = page.lang | default: site.lang -%}
+{%- assign t = site.data.ui[L] -%}
+{%- assign profile = site.data.profile -%}
+<header class="page-head">
+  <div class="shell page-head-photo">
+    <div>
+      <h1>{{ t.xp_page_title }}</h1>
+      <p class="lead">{{ t.xp_page_lead }}</p>
+    </div>
+    <img src="{{ profile.photo | relative_url }}" alt="{{ profile.name }}" width="400" height="400">
+  </div>
+</header>
+<section class="section shell">
+  <ol class="jobs">
+    {%- for job in site.data.experience %}
+    {%- assign j = job[L] %}
+    <li class="job">
+      <p class="job-period">{{ j.period }}</p>
+      <div>
+        <h2>{{ j.role }}</h2>
+        <p class="job-company">{% if job.url %}<a href="{{ job.url }}">{{ job.company }}</a>{% else %}{{ job.company }}{% endif %}{% if j.note %} ({{ j.note | downcase }}){% endif %}</p>
+        <ul>
+          {%- for b in j.bullets %}
+          <li>{{ b }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
+<section class="band">
+  <div class="shell two-col">
+    <div>
+      <h2>{{ t.education_title }}</h2>
+      {%- for e in site.data.education %}
+      <p><strong>{{ e[L].program }}</strong><br>{{ e[L].school }}, {{ e.period }}</p>
+      {%- endfor %}
+    </div>
+    <div>
+      <h2>{{ t.languages_title }}</h2>
+      <p>{{ t.languages_text }}</p>
+    </div>
+  </div>
+</section>

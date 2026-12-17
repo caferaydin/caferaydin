@@ -1,0 +1,12 @@
+- name: CoreX Agent Hub
+  url: https://github.com/caferaydin/CoreX-Agent-Hub
+  tr: Coding agent'ları yalıtılmış ortamda çalıştıran, kanıtını saklayan ve sonucu insan onayına bağlayan araç.
+  en: A tool that runs coding agents in isolation, stores the evidence and gates the result on human approval.
+- name: NationalityVerification
+  url: https://github.com/caferaydin/NationalityVerification
+  tr: Spring Boot ile kimlik doğrulama ve belge yükleme servisi, kavram kanıtı.
+  en: An identity verification and document upload service in Spring Boot, proof of concept.
+- name: MassSaga
+  url: https://github.com/caferaydin/MassSaga
+  tr: MassTransit ile saga orkestrasyonu örneği.
+  en: A saga orchestration example with MassTransit.
